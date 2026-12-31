@@ -1,0 +1,6 @@
+{
+  "name": "Happy New Year 2027",
+  "description": "An interactive starry night New Year 2027 wish experience with floating lanterns, fireworks, promises, a champagne toast, and Polaroid memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
